@@ -43,5 +43,15 @@
       "id": "WIZS1bTAwUo"
     }
   ],
+  "fornecedores": [
+    {
+      "nome": "Davi Prussek",
+      "razaoSocial": "pets inc.",
+      "documento": "100.000.000-00",
+      "telefone": "(00) 00000-0000",
+      "tipoServico": "Outros",
+      "id": "WgJX8zp-HgM"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

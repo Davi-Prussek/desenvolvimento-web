@@ -37,6 +37,21 @@ const router = createRouter({
       name: 'tutorDetails',
       component: () => import('@/views/TutorDetailsView.vue'),
     },
+    {
+      path: '/fornecedores',
+      name: 'fornecedores',
+      component: () => import('@/views/FornecedoresView.vue'),
+    },
+    {
+      path: '/fornecedores/novo',
+      name: 'addFornecedor',
+      component: () => import('@/views/AddFornecedorView.vue'),
+    },
+    {
+      path: '/fornecedores/:id/editar',
+      name: 'editFornecedor',
+      component: () => import('@/views/EditFornecedorView.vue'),
+    },
   ],
 });
 
